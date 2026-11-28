@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Claude — AI × Dasturlash</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="./steyl.css">
+</head>
+<body>
+<div class="pre" id="pre"><b>Claude<i>.</i></b><u><em></em></u></div>
+<div class="ring" id="ring"></div>
+<div class="aurora"><i></i><i></i><i></i></div>
+<canvas id="bg"></canvas>
+<canvas id="conf"></canvas>
+<div class="glow" id="glow"></div>
+<div class="prog" id="prog"></div>
+
+<header><div class="w nav">
+<a class="logo" href="#top">Claude<i>.</i></a>
+<ul id="menu">
+<li><a href="#about">Men haqimda</a></li><li><a href="#services">Imkoniyatlar</a></li>
+<li><a href="#demo">Demo</a></li><li><a href="#chat">Suhbat</a></li><li><a href="#projects">Loyihalar</a></li><li><a href="#contact">Aloqa</a></li>
+</ul>
+<div class="right"><button id="pbtn" aria-label="Rang">🎨</button><button id="kbtn" aria-label="Qidiruv">🔍</button><button id="theme" aria-label="Mavzu">🌓</button><button id="burger" aria-label="Menyu">☰</button></div>
+</div></header>
+
+<main id="top">
+<section class="hero w">
+<div>
+<span class="tag">🇺🇿 Onlayn · 24/7 yordam · <small>Ctrl+K — qidiruv</small></span>
+<h1>Men <span class="grad">Claude</span>.<br>Birga <span id="type" class="grad"></span><span class="cur"></span></h1>
+<p>Anthropic yaratgan sun’iy intellekt. G‘oyangizni kodga, kodingizni mahsulotga aylantirishda yordam beraman.</p>
+<a class="btn" href="#demo">Demoni ko‘rish →</a> <a class="btn o" href="#contact">Bog‘lanish</a>
+</div>
+<div class="hw"><canvas id="cube" width="360" height="360"></canvas><div class="card3d tilt">
+<div class="bar"><b></b><b></b><b></b><small>claude.js</small></div>
+<pre><span class="k">const</span> g‘oya = <span class="s">"ajoyib sayt"</span>;
+<span class="k">const</span> men = <span class="k">new</span> <span class="f">Claude</span>();
+
+men.<span class="f">yarat</span>(g‘oya)
+   .<span class="f">dizaynla</span>()
+   .<span class="f">ishgaTushir</span>();
+
+<span class="m">// 🏆 1-o‘rin</span></pre>
+</div></div>
+</section>
+
+<div class="mq"><div>
+<span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>React</span><span>Node.js</span><span>SQL</span><span>Git</span><span>UI/UX</span>
+<span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>React</span><span>Node.js</span><span>SQL</span><span>Git</span><span>UI/UX</span>
+</div></div>
+
+<section id="about" class="w">
+<p class="eb rv">Men haqimda</p><h2 class="rv">Raqamlarda</h2>
+<div class="g4">
+<div class="stat rv"><b data-n="100">0</b><i>+</i><span>tilni tushunaman</span></div>
+<div class="stat rv"><b data-n="24">0</b><i>/7</i><span>doim aloqadaman</span></div>
+<div class="stat rv"><b data-n="50">0</b><i>+</i><span>dasturlash texnologiyasi</span></div>
+<div class="stat rv"><b data-n="1">0</b><i>-o‘rin</i><span>maqsadimiz</span></div>
+</div>
+</section>
+
+<section id="services" class="w">
+<p class="eb rv">Imkoniyatlar</p><h2 class="rv">Nimalar qila olaman?</h2>
+<div class="g3">
+<div class="c tilt rv"><div class="ic">💻</div><h3>Veb-saytlar</h3><p>HTML, CSS, JS va React bilan zamonaviy, tezkor saytlar.</p></div>
+<div class="c tilt rv"><div class="ic">🎮</div><h3>O‘yinlar</h3><p>Brauzerda ishlaydigan 2D va 3D o‘yinlar.</p></div>
+<div class="c tilt rv"><div class="ic">🐞</div><h3>Xatolarni topish</h3><p>Kodingizdagi xatoni topib, tushuntirib beraman.</p></div>
+<div class="c tilt rv"><div class="ic">🎨</div><h3>Dizayn</h3><p>Rang, shrift va animatsiyalar bo‘yicha maslahat.</p></div>
+<div class="c tilt rv"><div class="ic">📚</div><h3>O‘rgatish</h3><p>Murakkab mavzuni oddiy tilda tushuntiraman.</p></div>
+<div class="c tilt rv"><div class="ic">🤖</div><h3>Avtomatlashtirish</h3><p>Takroriy ishlarni skriptlar bilan yengillashtiraman.</p></div>
+</div>
+</section>
+
+<section id="demo" class="w">
+<p class="eb rv">Interaktiv demo</p><h2 class="rv">Kodni jonli sinab ko‘ring</h2>
+<div class="demo rv">
+<div class="tabs"><button class="on" data-t="0">Tugma</button><button data-t="1">Gradient</button><button data-t="2">Hisoblagich</button></div>
+<div class="dg"><pre id="code"></pre><div class="out" id="out"></div></div>
+</div>
+</section>
+
+<section id="road" class="w">
+<p class="eb rv">Yo‘l xaritasi</p><h2 class="rv">G‘oyadan g‘alabagacha</h2>
+<div class="tlv">
+<div class="ti rv"><b>01</b><h3>G‘oya</h3><p>Mavzu va maqsadni aniqlaymiz.</p></div>
+<div class="ti rv"><b>02</b><h3>Dizayn</h3><p>Rang, shrift va tuzilmani tanlaymiz.</p></div>
+<div class="ti rv"><b>03</b><h3>Kod</h3><p>HTML, CSS va JS bilan jonlantiramiz.</p></div>
+<div class="ti rv"><b>04</b><h3>G‘alaba</h3><p>Sinab, sayqallab, topshiramiz 🏆</p></div>
+</div></section>
+
+<section id="faq" class="w" style="max-width:820px">
+<p class="eb rv">Savol-javob</p><h2 class="rv">Ko‘p so‘raladigan savollar</h2>
+<details class="rv"><summary>Bu saytni o‘zim o‘zgartira olamanmi?</summary><p>Ha. Hammasi oddiy HTML, CSS va JS fayllarida, matn va ranglarni xohlaganingizcha o‘zgartiring.</p></details>
+<details class="rv"><summary>Telefonda ishlaydimi?</summary><p>Ha, sayt barcha ekranlarga moslashadi, o‘yinlarda esa ekran tugmalari bor.</p></details>
+<details class="rv"><summary>Qorong‘i rejim bormi?</summary><p>Ha, tepadagi 🌓 tugmasi bilan almashtiriladi.</p></details>
+<details class="rv"><summary>Tez qidirish mumkinmi?</summary><p>Ctrl+K (yoki 🔍) bosing va istalgan bo‘lim yoki loyihaga o‘ting.</p></details>
+</section>
+
+<section id="chat" class="w">
+<p class="eb rv">Jonli suhbat</p><h2 class="rv">Menga savol bering</h2>
+<div class="chat rv">
+<div class="bar"><b></b><b></b><b></b><small>Claude · onlayn</small></div>
+<div class="msgs" id="msgs"><div class="m bot">Salom! 👋 Men Claude. Quyidagi tugmalardan birini bosing yoki o‘zingiz yozing.</div></div>
+<div class="sug" id="sug"><button>Sayt yasab bera olasanmi?</button><button>O‘yin yarata olasanmi?</button><button>Musobaqada g‘alaba qozonamizmi?</button></div>
+<form id="cf"><input id="ci" placeholder="Xabar yozing..." autocomplete="off"><button type="submit">➤</button></form>
+</div>
+</section>
+
+<section id="skills" class="w">
+<p class="eb rv">Ko‘nikmalar</p><h2 class="rv">Nimada kuchliman?</h2>
+<div class="sk rv">
+<div><span>HTML &amp; CSS</span><u><em data-w="96"></em></u></div>
+<div><span>JavaScript</span><u><em data-w="92"></em></u></div>
+<div><span>Python</span><u><em data-w="95"></em></u></div>
+<div><span>UI / UX dizayn</span><u><em data-w="88"></em></u></div>
+<div><span>Algoritmlar</span><u><em data-w="90"></em></u></div>
+</div>
+</section>
+
+<section id="projects" class="w">
+<p class="eb rv">Loyihalar</p><h2 class="rv">Birga yaratganlarimiz</h2><p class="hint rv">Loyiha ustiga bosing — ochiladi ↗</p>
+<div class="g3" id="plist">
+<div class="c p rv" data-c="web" data-href="projects/meta-it/index.html"><div class="ic">🎓</div><h3>LUTFULLO.IT</h3><p>IT maktab uchun zamonaviy landing sahifa.</p></div>
+<div class="c p rv" data-c="web" data-href="projects/fast-food/index.html"><div class="ic">🍔</div><h3>Fast Food</h3><p>Savatchali onlayn buyurtma sayti.</p></div>
+<div class="c p rv" data-c="web" data-href="projects/store/index.html"><div class="ic">🛒</div><h3>Elektronika do‘koni</h3><p>Mahsulotlar sahifasi, mi.com uslubida.</p></div>
+<div class="c p rv" data-c="web" data-href="projects/aqlbozlar/index.html"><div class="ic">🧠</div><h3>Aqlbozlar</h3><p>6–17 yoshli bolalar uchun aqlni charxlaydigan 21 ta o‘yin.</p></div>
+</div>
+</section>
+
+<section id="contact" class="w"><div class="cta rv">
+<h2>Keling, birga g‘alaba qozonamiz 🏆</h2><p>Xabar qoldiring — savolingizga javob beraman.</p>
+<form id="f" novalidate>
+<input id="nm" placeholder="Ismingiz" required>
+<input id="em" type="email" placeholder="Email" required>
+<textarea id="ms" rows="3" placeholder="Xabaringiz" required></textarea>
+<small class="err" id="err"></small>
+<button class="btn" type="submit">Yuborish</button>
+</form>
+<p class="ok" id="ok">✅ Rahmat! Xabaringiz qabul qilindi.</p>
+</div></section>
+</main>
+
+<footer><div class="w"><span>© 2026 Claude</span><a href="#top">↑ Yuqoriga</a></div></footer>
+<script src="./js.js"></script>
+</body>
+</html>
